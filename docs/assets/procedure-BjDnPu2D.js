@@ -1,0 +1,1 @@
+import{f as e}from"./analysis-CIPSF0sT.js";var t=e=>Number(e.toPrecision(10)).toString();function n(e,n){return e.flatMap((e,r)=>e===0?[]:[`(`+t(e)+`)`+(r?`(`+t(n)+`)`+(r>1?`^{`+r+`}`:``):``)])}function r(t){let n=t.actions.map(e);return{forces:n,sum:n.reduce((e,t)=>e+t.force,0),first:n.reduce((e,t)=>e+t.aboutA,0)}}export{n,r as t};

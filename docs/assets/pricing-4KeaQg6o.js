@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,{rates:n,density:r,factor:i}){e.set(t,structuredClone({rates:n,density:r,factor:i}))}var n=t=>e.get(t);export{t as n,n as t};
